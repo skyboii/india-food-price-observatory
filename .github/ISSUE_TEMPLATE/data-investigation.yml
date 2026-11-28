@@ -1,0 +1,31 @@
+name: Data investigation
+description: Validate a source, schema, license, join, or coverage assumption.
+title: "[Data]: "
+labels: ["data", "spike"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Source and URL
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question to resolve
+      description: State the access, license, coverage, quality, or join question.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence required
+      description: Require real source records and an explicit retrieval timestamp.
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Pass/fail criteria and limitations
+    validations:
+      required: true
